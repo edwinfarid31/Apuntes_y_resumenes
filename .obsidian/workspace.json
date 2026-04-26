@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Control/Funciones de transferencia en MATLAB.md",
+                "file": "Control/Muestreo mediante pulsos.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Funciones de transferencia en MATLAB"
+              "title": "Muestreo mediante pulsos"
             }
           }
         ],
@@ -213,12 +213,12 @@
   },
   "active": "9701948868eb649e",
   "lastOpenFiles": [
+    "Control/Funciones de transferencia en MATLAB.md",
     "Control/recursos/codigos/codigo.txt",
     "Control/recursos/codigos/Nuevo Documento de texto.txt",
     "Control/recursos/codigos",
     "Control/recursos/Nueva carpeta",
     "Pasted image 20260425183008.png",
-    "Control/Funciones de transferencia en MATLAB.md",
     "Control/Retenedor de orden cero ZOH.md",
     "Control/Muestreo mediante pulsos.md",
     "Control/recursos/img/ZOH.png",
@@ -244,7 +244,6 @@
     "Control/recursos",
     "Control",
     "Electronica industrial/Recursos/Img/Curva_SCR.png",
-    "Electronica industrial/Recursos/Img/SimboloTiristor.png",
-    "Electronica industrial/Recursos"
+    "Electronica industrial/Recursos/Img/SimboloTiristor.png"
   ]
 }

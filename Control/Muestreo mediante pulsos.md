@@ -16,7 +16,7 @@ $$x^*(t) = \sum x(kT)\delta(t - kT).$$
 
 
 <figure align="center">
-  <img src="./Recursos/img/Señal_muestreada.png" width="400">
+  <img src="./recursos/img/Señal_muestreada.png" width="400">
   <figcaption>Figura 1. Proceso de muestreo de una señal </figcaption>
 </figure>
 
@@ -41,3 +41,6 @@ y con lo anterior podemos ver que la transformada z  de una secuencia no es mas 
 #### ¿Por qué  esto es importante?
 - Esto nos demuestra que el plano z es el plano s enrollado y esto provoca que un punto en el plazo z sea infinitos puntos en el plano s. 
 - Un sistema en el plano Z es causal si sus polos están contenidos en el circulo unitario. 
+
+
+![Mi nueva figura](./recursos/img/Señal_muestreada.png)
