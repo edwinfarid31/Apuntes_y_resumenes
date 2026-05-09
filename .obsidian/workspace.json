@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AUTOS/Movilidad Electrica/libros/Vehiculos  electricos e hibridos/Acumuladores.md",
+                "file": "Electronica industrial/5.0 CONVERTIDORES CD-CD.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Acumuladores"
+              "title": "5.0 CONVERTIDORES CD-CD"
             }
           },
           {
@@ -210,12 +210,13 @@
   },
   "active": "473347c93766c4af",
   "lastOpenFiles": [
-    "Electronica industrial/5.0 CONVERTIDORES CD-CD.md",
     "Electronica industrial/4.1RECTIFICADOR CONTROLADO DE ONDA COMPLETA.md",
     "Electronica industrial/3.2 RECTIFICADOR MONOFASICO CONTROLADO DE MEDIA ONDA.md",
-    "Electronica industrial/3.1 RECTIFICADOR MONOFASICO NO CONTROLADO DE MEDIA ONDA.md",
     "Electronica industrial/3. RECTIFICADORES DE MEDIA ONDA.md",
     "Electronica industrial/2.0 TIRISTORES.md",
+    "AUTOS/Movilidad Electrica/libros/Vehiculos  electricos e hibridos/Acumuladores.md",
+    "Electronica industrial/5.0 CONVERTIDORES CD-CD.md",
+    "Electronica industrial/3.1 RECTIFICADOR MONOFASICO NO CONTROLADO DE MEDIA ONDA.md",
     "Control/4.2 Retenedor de orden cero ZOH.md",
     "Control/4.1 Muestreo mediante pulsos.md",
     "Control/3.1 LUGAR GEOMETRICO DE LAS RAICES LGR.md",
@@ -232,7 +233,6 @@
     "Pasted Image 20260506125406_887.png",
     "Pasted Image 20260506125126_529.png",
     "Pasted Image 20260506124948_249.png",
-    "AUTOS/Movilidad Electrica/libros/Vehiculos  electricos e hibridos/Acumuladores.md",
     "Sin título 1.md",
     "Control/Diapos/II_Sistemas Lineales Discretizados_handout (1).pdf",
     "Control/ejemplo.md",

@@ -17,7 +17,7 @@ Las baterías son elementos que transforman la energía eléctrica en energía q
 Están compuestas por un ánodo y un cátodo, en el medio de ellas se encuentra un medio el cual permite que se generan las relaciones químicas entre las dos placas.   
 
 <figure align="center">
-  <img src="recursos/Estructura_bateria.png" width="200">
+  <img src="./Recursos/Estructura_bateria.png" width="200">
   <figcaption>Figura 1. Estructura de una bateria  </figcaption>
 </figure>
 ### Características de las baterías
@@ -38,7 +38,7 @@ La tensión es la diferencia de potencial marcada entre sus terminales y ente ca
 **Tensión nominal:** Es la tensión de referencia de una batería y esta define que elementos se le pueden conectar ya que los elementos que conectemos deben poder aceptar esa tensión nominal. 
 
 <figure align="center">
-  <img src="recursos/Grafica_tension_bateria.png" width="260">
+  <img src="./Recursos/Grafica_tension_bateria.png" width="260">
   <figcaption>Figura 2. Variación de la tensión de una batería según el estado de carga </figcaption>
 </figure>
 
@@ -101,6 +101,6 @@ En los carros a combustión se acostumbra a ver una sola batería, pero en los v
 Una conexión en paralelo consiste en conectar por una banda todos los bornes positivos entre si y por otra banda todos los bornes negativos, como lo muestra la siguiente figura. 
 
 <figure align="center">
-  <img src="recursos/Conexion_paralelo_baterias.png" width="200">
+  <img src="./Recursos/Conexion_paralelo_baterias.png" width="200">
   <figcaption>Figura 3. batería en paralelo</figcaption>
 </figure>
