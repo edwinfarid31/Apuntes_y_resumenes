@@ -4,33 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "1286f70029b1c989",
+        "id": "2d02b4e5ab6ed89a",
         "type": "tabs",
         "children": [
           {
-            "id": "473347c93766c4af",
+            "id": "b9732ff16cee1b08",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Electronica industrial/5.0 CONVERTIDORES CD-CD.md",
+                "file": "AUTOS/Movilidad Electrica/2. MOTORES/1. LEYES FUNDAMENTALES.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "5.0 CONVERTIDORES CD-CD"
-            }
-          },
-          {
-            "id": "2ea278efee863107",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Excalidraw/Drawing 2026-05-07 08.45.14.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Drawing 2026-05-07 08.45.14.excalidraw"
+              "title": "1. LEYES FUNDAMENTALES"
             }
           }
         ]
@@ -208,49 +196,52 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "473347c93766c4af",
+  "active": "b9732ff16cee1b08",
   "lastOpenFiles": [
-    "Electronica industrial/4.1RECTIFICADOR CONTROLADO DE ONDA COMPLETA.md",
-    "Electronica industrial/3.2 RECTIFICADOR MONOFASICO CONTROLADO DE MEDIA ONDA.md",
-    "Electronica industrial/3. RECTIFICADORES DE MEDIA ONDA.md",
+    "AUTOS/Movilidad Electrica/2. MOTORES/Recursos/Img/mapa_campo_electrico.png",
+    "AUTOS/Movilidad Electrica/2. MOTORES/1. LEYES FUNDAMENTALES.md",
+    "AUTOS/Movilidad Electrica/2. MOTORES/Recursos/Img/Fuerza_lorenz_cable.png",
+    "AUTOS/Movilidad Electrica/2. MOTORES/Recursos/Img/Ejemplo_ley_lorentz.png",
+    "AUTOS/Movilidad Electrica/2. MOTORES/Recursos/Img",
     "Electronica industrial/2.0 TIRISTORES.md",
+    "AUTOS/Motores BLDC/INTRODUCCION MOTORES BLDC.md",
+    "AUTOS/Movilidad Electrica/2. MOTORES/Recursos/Img/Regla_mano_derecha.png",
+    "AUTOS/Movilidad Electrica/2. MOTORES/Recursos",
+    "AUTOS/Movilidad Electrica/2. MOTORES",
+    "IDIOMAS/INGLES/A2/Vocabulario.md",
+    "IDIOMAS/INGLES/A2/Recursos",
+    "IDIOMAS/INGLES/A2",
+    "IDIOMAS/INGLES",
+    "IDIOMAS",
     "AUTOS/Movilidad Electrica/libros/Vehiculos  electricos e hibridos/Acumuladores.md",
-    "Electronica industrial/5.0 CONVERTIDORES CD-CD.md",
-    "Electronica industrial/3.1 RECTIFICADOR MONOFASICO NO CONTROLADO DE MEDIA ONDA.md",
-    "Control/4.2 Retenedor de orden cero ZOH.md",
+    "Sin título 2.md",
+    "AUTOS/Motores BLDC/Notas BLDC Motors MathWorks.md",
     "Control/4.1 Muestreo mediante pulsos.md",
-    "Control/3.1 LUGAR GEOMETRICO DE LAS RAICES LGR.md",
-    "Electronica industrial/recursos/img/Grafica_tension_condensador.png",
-    "Excalidraw/Drawing 2026-05-07 08.45.14.excalidraw.md",
-    "Electronica industrial/recursos/img/Grafica_reductor.png",
-    "Pasted image 20260504171632.png",
-    "Electronica industrial/recursos/img/circuitos_convertidor_reductor.png",
-    "Excalidraw/Drawing 2026-05-06 18.38.19.excalidraw.md",
-    "Excalidraw/notas rapidas.md",
-    "Pasted Image 20260506132508_453.png",
-    "Pasted Image 20260506125613_854.png",
-    "Pasted Image 20260506125603_248.png",
-    "Pasted Image 20260506125406_887.png",
-    "Pasted Image 20260506125126_529.png",
-    "Pasted Image 20260506124948_249.png",
+    "Control/4.2 Retenedor de orden cero ZOH.md",
+    "Electronica industrial/4.1RECTIFICADOR CONTROLADO DE ONDA COMPLETA.md",
+    "Electronica industrial/3. RECTIFICADORES DE MEDIA ONDA.md",
+    "Electronica industrial/5.0 CONVERTIDORES CD-CD.md",
     "Sin título 1.md",
-    "Control/Diapos/II_Sistemas Lineales Discretizados_handout (1).pdf",
-    "Control/ejemplo.md",
+    "Control/3.1 LUGAR GEOMETRICO DE LAS RAICES LGR.md",
+    "ejemplos.md",
+    "Control/ejemplos.md",
+    "ejercicio de clase.md",
     "Control/A.1 Funciones de transferencia en MATLAB.md",
-    "AUTOS/Movilidad Electrica/1.2 Dimensionamiento del tren motriz en vehículos eléctricos.md",
-    "AUTOS/Movilidad Electrica/libros/Vehiculos  electricos e hibridos/recursos",
-    "AUTOS/Movilidad Electrica/libros/Vehiculos  electricos e hibridos",
-    "AUTOS/Movilidad Electrica/libros",
-    "AUTOS/Movilidad Electrica/notasRapidas.md",
+    "Control/Tercer corte.md",
+    "Control/taller.md",
+    "ejemplo tres.md",
     "Control/sol ejemplo.md",
-    "Excalidraw/Drawing 2026-04-28 10.19.41.excalidraw.md",
+    "Control/ejemplo.md",
+    "Electronica industrial/Recursos/Img/resumen_convertidores_CC.jpg",
+    "Electronica industrial/Recursos/Img/graficas_rectificador_reductor_elevador.png",
+    "Electronica industrial/Recursos/Img/convertidor_buck_boost_circuito.png",
+    "Excalidraw/Drawing 2026-05-07 08.45.14.excalidraw.md",
     "README.md",
-    "Control/Diapos/III_Análisis de Estabilidad en Dominio S (2).pdf",
-    "Control/Diapos/III_Análisis de Estabilidad en Dominio Z.pdf",
-    "Control/Diapos",
-    "Control/recursos/codigos/codigo.txt",
-    "Control/recursos/codigos/Nuevo Documento de texto.txt",
-    "Control/recursos/codigos",
-    "Control/Notas rapidas.md"
+    "AUTOS/Motores BLDC/recursos",
+    "AUTOS/Motores BLDC",
+    "Electronica industrial/Recursos/Img/Graficas_tensiones_corrientes_elevador.png",
+    "Electronica industrial/Recursos/Img/Circuito_convertidor_elevador.png",
+    "Electronica industrial/recursos/img/Grafica_tension_condensador.png",
+    "Control/Diapos/II_Sistemas Lineales Discretizados_handout (1).pdf"
   ]
 }
