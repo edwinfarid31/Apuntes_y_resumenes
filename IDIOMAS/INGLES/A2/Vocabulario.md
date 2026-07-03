@@ -1,30 +1,41 @@
+#ingles #vocubulario_ingles 
+
+#### grasslands
+
+| **Ingles** | **Español** |
+| ---------- | ----------- |
+| zebra      | cebra       |
+| Elephant   | elefante    |
+| lion       | leon        |
+| ostrich    | Avestruz    |
+| kangaroo   | canguro     |
+| giraffe    | girafa      |
 
 
-grasslands 
-zebra 
-Elephant 
-lion 
-ostrich 
-kangaroo
-giraffe
 
-wetlands
-duck
-crocodile
-salamander 
-beaver
-otter 
-heron
+#### wetlands
 
-the arctic 
-polar bear 
-penguin 
-artic fox
-walrus
-reindeer
-ox 
+| **Ingles** | **Español** |
+| ---------- | ----------- |
+| duck       | pato        |
+| crocodile  | cocodrilo   |
+| salamander | salamandra  |
+| beaver     | castor      |
+| otter      | nutria      |
+| heron      | garza       |
 
-desert 
+#### the arctic
+
+| **Ingles** | **Español** |
+| ---------- | ----------- |
+| polar bear | Oso polar   |
+| penguin    | pinguino    |
+| artic fox  | oso polar   |
+| walrus     | morsa       |
+| reindeer   | reno        |
+| ox         | buey        |
+
+#### desert
 camel 
 tortoise 
 vulture
@@ -32,7 +43,7 @@ rattlesnake
 meerkat
 coyote
 
-rainforest 
+**rainforest**
 frog
 gorilla
 jaguar
@@ -40,7 +51,7 @@ toucan
 capybara
 sloth
 
-ocean
+**ocean** 
 whale
 sea turtle
 shark
@@ -49,5 +60,19 @@ crab
 dolphin
 
 
-Animal body oarts
+### Animal body parts
+
+| **Ingles** | **Español** |
+| ---------- | ----------- |
+| claws      | Garras      |
+| horns      | cuernos     |
+| beak       | pico        |
+| fangs      | colmillos   |
+| wings      | alas        |
+| feathers   | plumas      |
+| fins       | aletas      |
+| tail       | cola        |
+| fur        | pelo        |
+| scales     | escamas     |
+
 
