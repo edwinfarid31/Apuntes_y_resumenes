@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/1. DIODOS.md",
+                "file": "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/0 Electrónica industrial.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1. DIODOS"
+              "title": "0 Electrónica industrial"
             }
           }
         ],
@@ -215,6 +215,7 @@
   },
   "active": "fb8f99a18e26c79f",
   "lastOpenFiles": [
+    "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/1. DIODOS.md",
     "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/0 Electrónica industrial.md",
     "README.md",
     "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/2.1 Rectificador media onda  no controlados.md",
@@ -229,7 +230,6 @@
     "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/recursos/img/RL_natural.png",
     "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/recursos/img/C_RC_Natural.png",
     "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/1.2 Diodos en circuitos.md",
-    "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/1. DIODOS.md",
     "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/recursos/img/CA-CD_Salida.png",
     "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/3 Tiristores.md",
     "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/2.2 Rectificadores onda completa  no controlados.md",
