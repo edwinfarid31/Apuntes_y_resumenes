@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/1. DIODOS.md",
+                "file": "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/2. Convertidores CA-CD.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1. DIODOS"
+              "title": "2. Convertidores CA-CD"
             }
           }
         ],
@@ -215,7 +215,11 @@
   },
   "active": "fb8f99a18e26c79f",
   "lastOpenFiles": [
+    "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/1.3 Circuitos AC.md",
+    "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/1.2 Diodos en circuitos.md",
+    "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/1.0 Parámetros de desempeño de los rectificadores.md",
     "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/0 Electrónica industrial.md",
+    "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/1. DIODOS.md",
     "README.md",
     "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/3.1 Rectificador controlados de media onda.md",
     "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/3 Tiristores.md",
@@ -223,10 +227,6 @@
     "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/2.2 Rectificadores no controlados onda completa.md",
     "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/2.1 Rectificador media onda  no controlados.md",
     "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/2. Convertidores CA-CD.md",
-    "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/1.3 Circuitos AC.md",
-    "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/1.2 Diodos en circuitos.md",
-    "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/1.0 Parámetros de desempeño de los rectificadores.md",
-    "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/1. DIODOS.md",
     "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/0. ELECTRONICA INDUSTRIAL.md",
     "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/2.1 Rectificador  no controlados de media onda.md",
     "UNIVERSIDAD/ELECTRONICA INDUSTRIAL/recursos/img/3Q_m_o_R.png",
